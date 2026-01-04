@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"hello-mcp": {
+			"type": "stdio",
+			"command": "../general/venv/bin/python3",
+			"args": [
+				"./needs_json_MCP_Server/minimal_mcp_server.py"
+			],
+			//"dev": "debug",
+		}
+	},
+	"inputs": []
+}

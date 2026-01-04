@@ -1,1 +1,1 @@
-# Minimal_needs_json_MCP_Server
+# Minimal MCP Server to get access to data inside a needs.json
