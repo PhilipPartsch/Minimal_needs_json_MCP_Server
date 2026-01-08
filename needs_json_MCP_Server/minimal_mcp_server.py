@@ -1,18 +1,20 @@
-#from:
-#https://scrapfly.io/blog/posts/how-to-build-an-mcp-server-in-python-a-complete-guide
+# from:
+# https://scrapfly.io/blog/posts/how-to-build-an-mcp-server-in-python-a-complete-guide
+# for:
+# https://code.visualstudio.com/docs/copilot/customization/mcp-servers
 
 from mcp.server.fastmcp import FastMCP
 
-# Server erstellen
-mcp = FastMCP("hello-mcp")
+# create Server
+mcp = FastMCP("sayHello")
 
-# Einfaches Tool
+# minimum tool
 @mcp.tool()
-def hello(name: str) -> str:
+def sayHello(name: str) -> str:
     """Say Hello to a person."""
     return f"Hello, {name}!"
 
 
-# Server starten (stdio für Continue / VS Code)
+# run Server (stdio for Continue / VS Code)
 if __name__ == "__main__":
     mcp.run(transport="stdio")

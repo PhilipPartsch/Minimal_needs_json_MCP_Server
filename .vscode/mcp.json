@@ -1,10 +1,18 @@
 {
 	"servers": {
-		"hello-mcp": {
+		"sayHello": {
 			"type": "stdio",
 			"command": "../general/venv/bin/python3",
 			"args": [
 				"./needs_json_MCP_Server/minimal_mcp_server.py"
+			],
+			//"dev": "debug",
+		},
+		"getNeedsData": {
+			"type": "stdio",
+			"command": "../general/venv/bin/python3",
+			"args": [
+				"./needs_json_MCP_Server/getNeedData.py"
 			],
 			//"dev": "debug",
 		}
